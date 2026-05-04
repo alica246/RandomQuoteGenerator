@@ -1,1 +1,2 @@
 # RandomQuoteGenerator
+# Итоговая аттестация
